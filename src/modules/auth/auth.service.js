@@ -1,7 +1,7 @@
-import User from "../user/userModel";
+import User from "../user/userModel.js";
 import jwt from "jsonwebtoken";
 import bcrypt from "bcryptjs";
-import ApiError from "../../utils/ApiError";
+import ApiError from "../../utils/ApiError.js";
 
 export const registerUser = async (userData) => {
   const { name, email, password } = userData;

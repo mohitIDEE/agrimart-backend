@@ -1,7 +1,7 @@
-import { registerUser } from "./auth.service";
-import loginUser from "./auth.service";
-import asyncHandler from "../../utils/asyncHandler";
-import ApiResponse from "../../utils/ApiResponse";
+import { registerUser, loginUser } from "./auth.service.js";
+
+import asyncHandler from "../../utils/asyncHandler.js";
+import ApiResponse from "../../utils/ApiResponse.js";
 
 export const register = asyncHandler(async (req, res) => {
   const userData = req.body;

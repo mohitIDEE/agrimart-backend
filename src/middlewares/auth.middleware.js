@@ -1,7 +1,7 @@
 import jwt from "jsonwebtoken";
-import asyncHandler from "../utils/asyncHandler";
-import ApiError from "../../utils/ApiError";
-import User from "./auth.model";
+import asyncHandler from "../utils/asyncHandler.js";
+import ApiError from "../utils/ApiError.js";
+import User from "../modules/user/userModel.js";
 
 export const verifyToken = asyncHandler(async (req, res, next) => {
   const authHeader = req.headers.authorization;
